@@ -1,0 +1,4 @@
+- Project title
+- Description
+- Technologies used: JavaScript ES6+
+- Features: Array methods, functions, destructuring, cart operations, discounts.
